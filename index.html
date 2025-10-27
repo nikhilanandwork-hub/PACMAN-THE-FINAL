@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Pac-Man</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <div class="score-container">
+                <div>SCORE: <span id="score">0</span></div>
+                <div>HIGH SCORE: <span id="highScore">0</span></div>
+            </div>
+            <div class="lives-container">
+                LIVES: <span id="lives">3</span>
+            </div>
+        </div>
+        <div id="maze-container">
+            <div id="game-board"></div>
+            <div id="game-message">READY!</div>
+        </div>
+        <div class="controls">
+            <button id="startButton">START GAME</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
